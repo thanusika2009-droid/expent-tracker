@@ -1,0 +1,100 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    color: #243b55;
+}
+
+h2 {
+    color: #243b55;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.card h3 {
+    color: #52677d;
+}
+
+.card h2 {
+    color: #16845b;
+}
+
+.form {
+    background-color: white;
+    padding: 25px;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+input, select {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #243b55;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #16845b;
+}
+
+#expenseList {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#expenseList li {
+    background-color: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 2px 6px #dddddd;
+}
+
+#expenseList button {
+    background-color: #d9534f;
+    padding: 8px 12px;
+}
+
+#expenseList button:hover {
+    background-color: #b52b27;
+}
+
